@@ -1,1 +1,2 @@
 this project demonstrates basic git operations.
+welcome to git
